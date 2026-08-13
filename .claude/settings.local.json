@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Force \"E:\\\\Koasac\\\\SAPPS\\\\Dot & Box Game\" | Select-Object Name, Mode | Format-Table -AutoSize; \"----\"; $PSVersionTable.PSVersion.ToString\\(\\); \"----\"; try { Add-Type -AssemblyName System.Drawing -ErrorAction Stop; \"System.Drawing OK\" } catch { \"System.Drawing FAIL: $_\" })"
+    ]
+  }
+}

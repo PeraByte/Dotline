@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette used by the splash screen and adaptive icon. -->
+    <color name="brand_ink">#0F1320</color>
+    <color name="brand_surface">#F6F7FB</color>
+    <color name="brand_indigo">#5B6CFF</color>
+    <color name="brand_coral">#FF6B6B</color>
+    <color name="ic_launcher_background">#101427</color>
+    <color name="splash_background">#101427</color>
+</resources>

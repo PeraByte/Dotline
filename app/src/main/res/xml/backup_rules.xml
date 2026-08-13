@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   The game stores no user data that needs backing up.
+   An empty rule set keeps Auto Backup a no-op.
+-->
+<full-backup-content>
+</full-backup-content>
